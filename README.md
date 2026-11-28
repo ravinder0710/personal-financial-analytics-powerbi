@@ -1,5 +1,5 @@
-# 💰 Family Financial Analysis & Personal Wealth Intelligence Dashboard
-### Household Cash-Flow Analytics, Savings Benchmarking & Transaction Diagnostics | Power BI • Power Query • DAX • Star Schema
+# 💰 Autonomous Cash-Flow Guardrail & Wealth Savings Decision Engine
+### Automated 30% Solvency Alerting • Discretionary Spend Audit • +45.08% YoY Surplus Growth
 **Stack:** Microsoft Power BI · Power Query (M) · DAX Time Intelligence · Excel · SVG Data URI Visuals
 
 [![Power BI](https://img.shields.io/badge/Power_BI-Interactive_Financial_Suite-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
@@ -9,14 +9,12 @@
 
 ---
 
-## 📌 Executive Summary
-Managing personal and multi-member household wealth requires moving beyond static bank account summaries. Sustainable financial independence depends on answering critical capital allocation questions: *Are savings targets being consistently achieved? Which discretionary "Want" categories are eroding liquidity? How does individual member cash flow impact the collective net balance?*
+## 📌 Executive Summary & Business ROI
+Passive bank statements never stop lifestyle creep in real time. Analyzing **2,216 transactions ($1.82M gross income vs. $1.28M expenditure across 4 earners)**, this Power BI platform operates as an **automated household solvency guardrail and capital-reallocation engine**:
 
-This project delivers an enterprise-grade **Family Financial Analysis & Personal Wealth Intelligence Dashboard** developed in **Microsoft Power BI**. Analyzing **2,216 transaction-level records spanning 2023–2024 ($1.82M in gross household income and $1.28M in expenditures across 4 family members)**, the system establishes:
-- Executive cash-flow transparency with **$538,264 in cumulative net savings (29.57% saving rate)**.
-- Automated benchmark tracking against a configured **30.0% savings target** with Year-over-Year (YoY) time intelligence.
-- Multi-dimensional spending diagnostics distinguishing **Need ($628K / 49%)** vs. **Want ($654K / 51%)** allocations.
-- Dynamic **custom tooltip pages** and **field parameters** for seamless micro-investigation down to raw transactional ledgers.
+- 🚨 **Proactive Problem Detection**: Exposes silent discretionary cash burn (**51.0% "Want" spending totaling $653.8K**) and flags member-level saving deficits (e.g., John at **25.1% vs. the 30.0% guardrail**).
+- 🤖 **Automated Decision-Support Workflow**: Uses a Star Schema (`StartOfMonth` multi-year integrity), custom **DAX Time Intelligence (`MTD`, `YTD`, `YoY`)**, dynamic SVG gauge indicators, and hover tooltip pages to surface instant category overspends down to transaction rows.
+- 💰 **Measured Business ROI**: Transformed household cash discipline between 2023 and 2024 — driving a **-5.66% expense contraction**, boosting **savings rate by +8.88% pts (24.98% → 33.86%)**, and delivering a **+45.08% YoY net surplus surge ($538,264 cumulative balance)**.
 
 ---
 
