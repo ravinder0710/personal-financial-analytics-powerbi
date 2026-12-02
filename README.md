@@ -2,6 +2,7 @@
 ### Automated 30% Solvency Alerting • Discretionary Spend Audit • +45.08% YoY Surplus Growth
 **Stack:** Microsoft Power BI · Power Query (M) · DAX Time Intelligence · Excel · SVG Data URI Visuals
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/finance-project.html)
 [![Power BI](https://img.shields.io/badge/Power_BI-Interactive_Financial_Suite-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![DAX](https://img.shields.io/badge/DAX-Time_Intelligence_&_KPIs-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
 [![Power Query](https://img.shields.io/badge/Power_Query-ETL_&_Dimensional_Modeling-yellow?style=for-the-badge)]()
@@ -294,8 +295,10 @@ personal-financial-analytics-powerbi/
 ## 👨‍💼 Author & Contact
 
 **Ravinder Gupta**  
-*Data Analyst | Business Intelligence & Financial Analytics Specialist*  
+*Independent Analytics Consultant | Data & BI Analyst*  
 
 - 📍 **Location:** Gurugram (Delhi-NCR), India  
+- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
+- 💼 **LinkedIn:** [linkedin.com/in/ravinder-gupta-da](https://www.linkedin.com/in/ravinder-gupta-da)  
 - 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
 - 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
